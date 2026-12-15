@@ -1,0 +1,39 @@
+ChargeRest — License Agreement / Лицензионное соглашение
+
+Copyright (c) 2026 the ChargeRest author. All rights reserved.
+
+ENGLISH
+
+1. You may download, install and use ChargeRest free of charge on any number of Macs you own
+   or control, for personal or work use.
+2. You may share links to the official download page. You may not sell ChargeRest, distribute
+   modified copies, or redistribute it bundled with other software without written permission.
+3. You may not decompile, disassemble or reverse engineer ChargeRest, or remove or bypass any
+   licensing mechanism, except where applicable law expressly permits it.
+4. The source code of the ChargeRest service (the part that runs with administrator rights) is
+   published in this repository for review. You may read it, build it, run its tests and compare
+   the result with official releases. You may not distribute it, modified or not, or use it in
+   other products without written permission. The source of the app itself is not published.
+5. ChargeRest is provided "AS IS", without warranty of any kind. It changes how your Mac charges
+   its battery; you use it at your own risk. The author is not liable for any damage, data loss
+   or battery wear arising from its use.
+6. Future versions may be distributed under different terms. This license applies to the version
+   it ships with.
+
+РУССКИЙ
+
+1. Вы можете бесплатно скачивать, устанавливать и использовать ChargeRest на любом количестве
+   своих Mac для личных и рабочих задач.
+2. Делиться ссылками на официальную страницу загрузки можно. Продавать ChargeRest, распространять
+   изменённые копии или включать его в другие программы без письменного разрешения нельзя.
+3. Декомпилировать, дизассемблировать и иначе исследовать устройство ChargeRest, а также удалять
+   или обходить механизмы лицензирования запрещено, кроме случаев, прямо разрешённых законом.
+4. Исходный код службы ChargeRest (части, которая работает с правами администратора) опубликован в
+   этом репозитории для проверки. Его можно читать, собирать, запускать тесты и сравнивать результат
+   с официальными релизами. Распространять его, в изменённом или исходном виде, и использовать в
+   других программах без письменного разрешения нельзя. Код самого приложения не публикуется.
+5. ChargeRest предоставляется «как есть», без каких-либо гарантий. Программа меняет режим зарядки
+   батареи; вы используете её на свой риск. Автор не отвечает за ущерб, потерю данных или износ
+   батареи, связанные с её использованием.
+6. Будущие версии могут распространяться на других условиях. Это соглашение относится к версии,
+   с которой оно поставляется.
